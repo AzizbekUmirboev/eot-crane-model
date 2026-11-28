@@ -1,0 +1,156 @@
+
+# ==========================================
+# OPERATING SYSTEM
+# ==========================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100/
+.Trashes/
+._*
+
+# ==========================================
+# EDITORS AND IDEs
+# ==========================================
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+
+# Visual Studio
+.vs/
+
+# ==========================================
+# AI DEVELOPMENT TOOLS
+# ==========================================
+
+# Claude Code
+.claude/
+CLAUDE.md
+
+# AI coding assistants
+AGENTS.md
+.aider*
+.cursor/
+.continue/
+.windsurf/
+.gemini/
+
+# GitHub Copilot instructions
+.github/copilot-instructions.md
+.github/instructions/
+
+# ==========================================
+# TEMPORARY AND BACKUP FILES
+# ==========================================
+
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.old
+*.orig
+*.rej
+*~
+
+# Office temporary files
+~$*
+
+# ==========================================
+# LOG FILES
+# ==========================================
+
+*.log
+
+# ==========================================
+# BUILD ARTIFACTS
+# ==========================================
+
+build/
+dist/
+out/
+bin/
+obj/
+Debug/
+Release/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.class
+*.pdb
+*.ilk
+*.pch
+*.lib
+*.a
+
+# ==========================================
+# PYTHON
+# ==========================================
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+.venv/
+venv/
+env/
+
+# ==========================================
+# JAVASCRIPT AND NODE.JS
+# ==========================================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ==========================================
+# ARDUINO AND PLATFORMIO
+# ==========================================
+
+.pio/
+
+# ==========================================
+# SECURITY AND LOCAL CONFIGURATION
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ==========================================
+# TESTING AND COVERAGE
+# ==========================================
+
+coverage/
+htmlcov/
